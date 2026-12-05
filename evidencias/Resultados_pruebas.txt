@@ -1,0 +1,8 @@
+OK: cola circular, expansión y FIFO
+t=1: [V3 [E] pasa por NORTE; espera: 1 s]
+t=2: [V1 pasa por NORTE; espera: 2 s]
+t=11: [V2 pasa por ESTE; espera: 11 s]
+Atendidos: 3 | Pendientes: 0 | Promedio: 4.67 s
+OK: prioridad, semáforo y promedio
+intervalo=4 llegadas=60 atendidos=56 pendientes=4 promedio=4.43 total=248
+intervalo=1 llegadas=240 atendidos=120 pendientes=120 promedio=16.00 total=1920
